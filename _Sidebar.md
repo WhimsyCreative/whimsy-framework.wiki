@@ -1,2 +1,2 @@
-+ [View Demo](http://demo.thefanciful.com)
-+ [Support](http://docs.thefanciful.com)
++ [View Demo](http://demo.whimsycreative.co)
++ [Support](http://whimsycreative.co/docs)
